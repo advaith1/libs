@@ -205,7 +205,8 @@ export const libs: Lib[] = [
 		componentsV2: 'Yes'
 	},
 	{
-		name: 'aegis.cpp 🪦',
+		name: 'aegis.cpp',
+		deprecated: true,
 		url: 'https://github.com/zeroxs/aegis.cpp',
 		language: 'C++',
 		apiVer: 6,
@@ -624,7 +625,8 @@ export const libs: Lib[] = [
 		componentsV2: 'Yes'
 	},
 	{
-		name: 'Disgord 🪦',
+		name: 'Disgord',
+		deprecated: true,
 		url: 'https://github.com/andersfylling/disgord',
 		language: 'Go',
 		apiVer: 9,
@@ -736,7 +738,8 @@ export const libs: Lib[] = [
 		componentsV2: 'No'
 	},
 	{
-		name: 'catnip 🪦',
+		name: 'catnip',
+		deprecated: true,
 		url: 'https://github.com/mewna/catnip',
 		language: 'Java',
 		apiVer: 9,
@@ -823,7 +826,8 @@ export const libs: Lib[] = [
 		componentsV2: 'Yes'
 	},
 	{
-		name: 'Javacord 🪦',
+		name: 'Javacord',
+		deprecated: true,
 		url: 'https://github.com/Javacord/Javacord',
 		language: 'Java',
 		apiVer: 10,
@@ -1022,7 +1026,8 @@ export const libs: Lib[] = [
 		componentsV2: 'No'
 	},
 	{
-		name: 'Dysnomia 🍴',
+		name: 'Dysnomia',
+		fork: true,
 		url: 'https://github.com/projectdysnomia/dysnomia',
 		language: 'JavaScript',
 		apiVer: 10,
@@ -1224,7 +1229,8 @@ export const libs: Lib[] = [
 		componentsV2: 'No'
 	},
 	{
-		name: 'Discall 🪦',
+		name: 'Discall',
+		deprecated: true,
 		url: 'https://github.com/Discall-Development/Discall',
 		language: 'JavaScript',
 		apiVer: 10,
@@ -1541,7 +1547,8 @@ export const libs: Lib[] = [
 		componentsV2: 'Yes'
 	},
 	{
-		name: 'disnake 🍴',
+		name: 'disnake',
+		fork: true,
 		url: 'https://github.com/DisnakeDev/disnake',
 		language: 'Python',
 		apiVer: 10,
@@ -1569,7 +1576,9 @@ export const libs: Lib[] = [
 		componentsV2: 'Yes',
 	},
 	{
-		name: 'enhanced-discord.py 🍴🪦',
+		name: 'enhanced-discord.py',
+		fork: true,
+		deprecated: true,
 		url: 'https://github.com/iDevision/enhanced-discord.py',
 		language: 'Python',
 		apiVer: 8,
@@ -1681,7 +1690,8 @@ export const libs: Lib[] = [
 		componentsV2: 'No'
 	},
 	{
-		name: 'NAFF 🪦',
+		name: 'NAFF',
+		deprecated: true,
 		url: 'https://github.com/NAFTeam/NAFF',
 		language: 'Python',
 		apiVer: 10,
@@ -1709,7 +1719,8 @@ export const libs: Lib[] = [
 		componentsV2: 'No'
 	},
 	{
-		name: 'nextcord 🍴',
+		name: 'nextcord',
+		fork: true,
 		url: 'https://github.com/nextcord/nextcord',
 		language: 'Python',
 		apiVer: 10,
@@ -1743,7 +1754,8 @@ export const libs: Lib[] = [
 		componentsV2: 'No'
 	},
 	{
-		name: 'pycord 🍴',
+		name: 'pycord',
+		fork: true,
 		url: 'https://github.com/Pycord-Development/pycord',
 		language: 'Python',
 		apiVer: 10,
@@ -1988,7 +2000,9 @@ export const libs: Lib[] = [
 		componentsV2: 'Yes'
 	},
 	{
-		name: 'Swiftcord 🍴🪦',
+		name: 'Swiftcord',
+		fork: true,
+		deprecated: true,
 		url: 'https://github.com/SketchMaster2001/Swiftcord',
 		language: 'Swift',
 		apiVer: 9,
@@ -2016,7 +2030,8 @@ export const libs: Lib[] = [
 		componentsV2: 'No'
 	},
 	{
-		name: 'SwiftDiscord 🪦',
+		name: 'SwiftDiscord',
+		deprecated: true,
 		url: 'https://github.com/nuclearace/SwiftDiscord',
 		language: 'Swift',
 		apiVer: '6 stable, 8 dev',
