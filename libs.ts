@@ -12,26 +12,30 @@ export const libs: Lib[] = [
 		apiVer: 10,
 		gwVer: 10,
 		voiceVer: '-',
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Partial',
+		slashCommands: {
+			text: 'Partial',
+			details: 'Missing: file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: channel_types and default_values on select menus, collapsibles, overflow menus, thumbnail sizes'
+		},
+		modals: {
+			text: 'Partial',
+			details: 'Missing: select menus, file uploads, color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Partial',
 		monetization: 'No',
 		userApps: 'No',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No',
-		componentsV2: 'Yes'
+		appEmoji: 'No'
 	},
 	{
 		name: 'Orca',
@@ -40,26 +44,27 @@ export const libs: Lib[] = [
 		apiVer: 9,
 		gwVer: 9,
 		voiceVer: '-',
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Partial',
+		slashCommands: {
+			text: 'Partial',
+			details: 'Missing: autocomplete, perms v2, localization, file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: user/role/mentionable/channel selects, Components V2'
+		},
+		modals: 'No',
 		threads: 'Yes',
 		guildStickers: 'No',
 		contextMenus: 'Yes',
-		autocomplete: 'No',
 		scheduledEvents: 'No',
 		timeouts: 'No',
-		modals: 'No',
-		permsv2: 'No',
 		automod: 'No',
-		localization: 'No',
 		forums: 'No',
 		monetization: 'No',
 		userApps: 'No',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No',
-		componentsV2: 'No'
+		appEmoji: 'No'
 	},
 	{
 		name: 'DisCatSharp',
@@ -68,26 +73,30 @@ export const libs: Lib[] = [
 		apiVer: 10,
 		gwVer: 10,
 		voiceVer: 'E2EE',
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		slashCommands: {
+			text: 'Partial, Dev Version',
+			details: 'Missing: file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial, Dev Version',
+			details: 'Missing: collapsibles, overflow menus, thumbnail sizes'
+		},
+		modals: {
+			text: 'Partial, Dev Version',
+			details: 'Missing: file_types on file uploads, color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Yes',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes',
-		componentsV2: 'Yes'
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'Discord.Net',
@@ -96,26 +105,30 @@ export const libs: Lib[] = [
 		apiVer: 10,
 		gwVer: 10,
 		voiceVer: 'E2EE',
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		slashCommands: {
+			text: 'Partial',
+			details: 'Missing: file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial, Dev Version',
+			details: 'Missing: collapsibles, overflow menus, thumbnail sizes'
+		},
+		modals: {
+			text: 'Partial, Dev Version',
+			details: 'Missing: color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Yes',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes',
-		componentsV2: 'Yes'
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'DSharpPlus',
@@ -124,26 +137,36 @@ export const libs: Lib[] = [
 		apiVer: 10,
 		gwVer: 10,
 		voiceVer: 'E2EE (Dev Version)',
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		slashCommands: {
+			text: 'Partial, Dev Version',
+			details: 'Missing: file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial, Has PRs',
+			urls: [
+				'https://github.com/DSharpPlus/DSharpPlus/pull/2490',
+				'https://github.com/DSharpPlus/DSharpPlus/pull/2492',
+				'https://github.com/DSharpPlus/DSharpPlus/pull/2494'
+			],
+			details: 'Missing: Components V2 (in dev version), collapsibles, overflow menus, thumbnail sizes'
+		},
+		modals: {
+			text: 'Partial, Has PR',
+			url: 'https://github.com/DSharpPlus/DSharpPlus/pull/2493',
+			details: 'Missing: select menus and file uploads (in dev version), color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Dev Version',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Dev Version',
 		userApps: 'Dev Version',
 		polls: 'Dev Version',
 		forwarding: 'Dev Version',
-		appEmoji: 'Dev Version',
-		componentsV2: 'Dev Version'
+		appEmoji: 'Dev Version'
 	},
 	{
 		name: 'NetCord',
@@ -153,25 +176,26 @@ export const libs: Lib[] = [
 		gwVer: 10,
 		voiceVer: 'E2EE',
 		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: collapsibles, overflow menus, thumbnail sizes'
+		},
+		modals: {
+			text: 'Partial',
+			details: 'Missing: color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Yes',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes',
-		componentsV2: 'Yes'
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'Remora.Discord',
@@ -180,26 +204,30 @@ export const libs: Lib[] = [
 		apiVer: 10,
 		gwVer: 10,
 		voiceVer: '-',
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		slashCommands: {
+			text: 'Partial',
+			details: 'Missing: file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: collapsibles, overflow menus, thumbnail sizes'
+		},
+		modals: {
+			text: 'Partial',
+			details: 'Missing: select menus, file uploads, color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Partial',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'No',
-		componentsV2: 'Yes'
+		appEmoji: 'No'
 	},
 	{
 		name: 'D++',
@@ -209,25 +237,26 @@ export const libs: Lib[] = [
 		gwVer: 10,
 		voiceVer: 'E2EE',
 		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: collapsibles, overflow menus, thumbnail sizes'
+		},
+		modals: {
+			text: 'Partial',
+			details: 'Missing: color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Yes',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes',
-		componentsV2: 'Yes'
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'Discord++',
@@ -236,26 +265,27 @@ export const libs: Lib[] = [
 		apiVer: 9,
 		gwVer: 9,
 		voiceVer: '-',
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Partial',
+		slashCommands: {
+			text: 'Partial',
+			details: 'Missing: autocomplete, perms v2, localization, file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: user/role/mentionable/channel selects, Components V2'
+		},
+		modals: 'No',
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'No',
 		scheduledEvents: 'No',
 		timeouts: 'No',
-		modals: 'No',
-		permsv2: 'No',
 		automod: 'No',
-		localization: 'No',
 		forums: 'No',
 		monetization: 'No',
 		userApps: 'No',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No',
-		componentsV2: 'No'
+		appEmoji: 'No'
 	},
 	{
 		name: 'DiscordCoreAPI',
@@ -264,26 +294,30 @@ export const libs: Lib[] = [
 		apiVer: 10,
 		gwVer: 10,
 		voiceVer: '4',
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		slashCommands: {
+			text: 'Partial',
+			details: 'Missing: file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: Components V2'
+		},
+		modals: {
+			text: 'Partial',
+			details: 'Missing: select menus, file uploads, color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'No',
 		userApps: 'No',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No',
-		componentsV2: 'No'
+		appEmoji: 'No'
 	},
 	{
 		name: 'Sleepy Discord',
@@ -292,26 +326,30 @@ export const libs: Lib[] = [
 		apiVer: 10,
 		gwVer: 10,
 		voiceVer: 3,
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Partial',
+		slashCommands: {
+			text: 'Partial',
+			details: 'Missing: perms v2, localization, file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: user/role/mentionable/channel selects, Components V2'
+		},
+		modals: {
+			text: 'Partial',
+			details: 'Missing: select menus, file uploads, color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'No',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'No',
 		timeouts: 'No',
-		modals: 'Yes',
-		permsv2: 'No',
 		automod: 'No',
-		localization: 'No',
 		forums: 'No',
 		monetization: 'No',
 		userApps: 'No',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No',
-		componentsV2: 'No'
+		appEmoji: 'No'
 	},
 	{
 		name: 'discljord',
@@ -320,26 +358,27 @@ export const libs: Lib[] = [
 		apiVer: 9,
 		gwVer: 9,
 		voiceVer: '-',
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Partial',
+		slashCommands: {
+			text: 'Partial',
+			details: 'Missing: perms v2, localization, file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: user/role/mentionable/channel selects, Components V2'
+		},
+		modals: 'No',
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'No',
 		timeouts: 'No',
-		modals: 'No',
-		permsv2: 'No',
 		automod: 'No',
-		localization: 'No',
 		forums: 'No',
 		monetization: 'No',
 		userApps: 'No',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No',
-		componentsV2: 'No'
+		appEmoji: 'No'
 	},
 	{
 		name: 'discordcr',
@@ -348,25 +387,12 @@ export const libs: Lib[] = [
 		apiVer: 9,
 		gwVer: 9,
 		voiceVer: 4,
-		slashCommands: {
-			text: 'Has a PR',
-			url: 'https://github.com/shardlab/discordcr/pull/31'
-		},
-		buttons: {
-			text: 'Has a PR',
-			url: 'https://github.com/shardlab/discordcr/pull/31'
-		},
-		selectMenus: {
-			text: 'Has a PR',
-			url: 'https://github.com/shardlab/discordcr/pull/31'
-		},
+		slashCommands: 'No',
+		messageComponents: 'No',
+		modals: 'No',
 		threads: 'Yes',
 		guildStickers: 'No',
 		contextMenus: {
-			text: 'Has a PR',
-			url: 'https://github.com/shardlab/discordcr/pull/31'
-		},
-		autocomplete: {
 			text: 'Has a PR',
 			url: 'https://github.com/shardlab/discordcr/pull/31'
 		},
@@ -375,26 +401,13 @@ export const libs: Lib[] = [
 			url: 'https://github.com/shardlab/discordcr/pull/37'
 		},
 		timeouts: 'No',
-		modals: {
-			text: 'Has a PR',
-			url: 'https://github.com/shardlab/discordcr/pull/31'
-		},
-		permsv2: {
-			text: 'Has a PR',
-			url: 'https://github.com/shardlab/discordcr/pull/31'
-		},
 		automod: 'No',
-		localization: {
-			text: 'Has a PR',
-			url: 'https://github.com/shardlab/discordcr/pull/31'
-		},
 		forums: 'No',
 		monetization: 'No',
 		userApps: 'No',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No',
-		componentsV2: 'No'
+		appEmoji: 'No'
 	},
 	{
 		name: 'Mineral',
@@ -403,26 +416,30 @@ export const libs: Lib[] = [
 		apiVer: 10,
 		gwVer: 10,
 		voiceVer: '-',
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		slashCommands: {
+			text: 'Partial, Dev Version',
+			details: 'Missing: perms v2'
+		},
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: collapsibles, overflow menus, thumbnail sizes'
+		},
+		modals: {
+			text: 'Partial',
+			details: 'Missing: color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Dev Version',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Yes',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes',
-		componentsV2: 'Yes'
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'nyxx',
@@ -431,26 +448,30 @@ export const libs: Lib[] = [
 		apiVer: 10,
 		gwVer: 10,
 		voiceVer: 4,
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		slashCommands: {
+			text: 'Partial',
+			details: 'Missing: file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: collapsibles, overflow menus, thumbnail sizes'
+		},
+		modals: {
+			text: 'Partial',
+			details: 'Missing: file_types on file uploads, color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Yes',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes',
-		componentsV2: 'Yes'
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'coxir',
@@ -460,25 +481,23 @@ export const libs: Lib[] = [
 		gwVer: 8,
 		voiceVer: 4,
 		slashCommands: 'No',
-		buttons: 'Yes',
-		selectMenus: 'No',
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: select menus, Components V2'
+		},
+		modals: 'No',
 		threads: 'No',
 		guildStickers: 'No',
 		contextMenus: 'No',
-		autocomplete: 'No',
 		scheduledEvents: 'No',
 		timeouts: 'No',
-		modals: 'No',
-		permsv2: 'No',
 		automod: 'No',
-		localization: 'No',
 		forums: 'No',
 		monetization: 'No',
 		userApps: 'No',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No',
-		componentsV2: 'No'
+		appEmoji: 'No'
 	},
 	{
 		name: 'Nostrum',
@@ -487,26 +506,30 @@ export const libs: Lib[] = [
 		apiVer: 10,
 		gwVer: 10,
 		voiceVer: 'E2EE (Dev Version)',
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		slashCommands: {
+			text: 'Partial',
+			details: 'Missing: perms v2, localization, file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: Components V2'
+		},
+		modals: {
+			text: 'Partial',
+			details: 'Missing: select menus, file uploads, color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'No',
 		automod: 'Yes',
-		localization: 'No',
 		forums: 'Yes',
 		monetization: 'No',
 		userApps: 'No',
 		polls: 'Yes',
 		forwarding: 'No',
-		appEmoji: 'Dev Version',
-		componentsV2: 'No'
+		appEmoji: 'Dev Version'
 	},
 	{
 		name: 'arikawa',
@@ -515,26 +538,30 @@ export const libs: Lib[] = [
 		apiVer: 9,
 		gwVer: 9,
 		voiceVer: 4,
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		slashCommands: {
+			text: 'Partial',
+			details: 'Missing: file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: Components V2 (in dev version), collapsibles, overflow menus, thumbnail sizes'
+		},
+		modals: {
+			text: 'Partial',
+			details: 'Missing: select menus and file uploads (in dev version), file_types on file uploads, color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Partial',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Partial',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'No',
 		userApps: 'No',
 		polls: 'Dev Version',
 		forwarding: 'Yes',
-		appEmoji: 'No',
-		componentsV2: 'Dev Version'
+		appEmoji: 'No'
 	},
 	{
 		name: 'DiscordGo',
@@ -543,26 +570,30 @@ export const libs: Lib[] = [
 		apiVer: 9,
 		gwVer: 9,
 		voiceVer: 1,
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		slashCommands: {
+			text: 'Partial',
+			details: 'Missing: file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: collapsibles, overflow menus, thumbnail sizes'
+		},
+		modals: {
+			text: 'Partial',
+			details: 'Missing: select menus and file uploads (in dev version), file_types on file uploads, color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Yes',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes',
-		componentsV2: 'Yes'
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'disgo',
@@ -572,25 +603,20 @@ export const libs: Lib[] = [
 		gwVer: 10,
 		voiceVer: 'E2EE',
 		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		messageComponents: 'Yes',
+		modals: 'Yes',
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Yes',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes',
-		componentsV2: 'Yes'
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'Postcord',
@@ -599,26 +625,27 @@ export const libs: Lib[] = [
 		apiVer: 9,
 		gwVer: '-',
 		voiceVer: '-',
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Partial',
+		slashCommands: {
+			text: 'Partial',
+			details: 'Missing: localization, file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: user/role/mentionable/channel selects, Components V2'
+		},
+		modals: 'No',
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'No',
-		permsv2: 'Yes',
 		automod: 'No',
-		localization: 'No',
 		forums: 'No',
 		monetization: 'No',
 		userApps: 'No',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No',
-		componentsV2: 'No'
+		appEmoji: 'No'
 	},
 	{
 		name: 'Calamity',
@@ -627,26 +654,30 @@ export const libs: Lib[] = [
 		apiVer: 10,
 		gwVer: 9,
 		voiceVer: '-',
-		slashCommands: 'Partial',
-		buttons: 'Yes',
-		selectMenus: 'Partial',
+		slashCommands: {
+			text: 'Partial',
+			details: 'Missing: registering commands, reading command options, reading autocomplete input, perms v2, localization, file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: user/role/mentionable/channel selects, Components V2'
+		},
+		modals: {
+			text: 'Partial',
+			details: 'Missing: select menus, file uploads, color pickers'
+		},
 		threads: 'No',
 		guildStickers: 'No',
 		contextMenus: 'No',
-		autocomplete: 'Partial',
 		scheduledEvents: 'No',
 		timeouts: 'No',
-		modals: 'Yes',
-		permsv2: 'No',
 		automod: 'No',
-		localization: 'No',
 		forums: 'Partial',
 		monetization: 'No',
 		userApps: 'No',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No',
-		componentsV2: 'No'
+		appEmoji: 'No'
 	},
 	{
 		name: 'discord-haskell',
@@ -655,26 +686,30 @@ export const libs: Lib[] = [
 		apiVer: 10,
 		gwVer: 10,
 		voiceVer: 4,
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		slashCommands: {
+			text: 'Partial',
+			details: 'Missing: file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: Components V2'
+		},
+		modals: {
+			text: 'Partial',
+			details: 'Missing: select menus, file uploads, color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Dev Version',
 		monetization: 'No',
 		userApps: 'No',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No',
-		componentsV2: 'No'
+		appEmoji: 'No'
 	},
 	{
 		name: 'discord.jar',
@@ -683,26 +718,30 @@ export const libs: Lib[] = [
 		apiVer: 10,
 		gwVer: 10,
 		voiceVer: 4,
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		slashCommands: {
+			text: 'Partial',
+			details: 'Missing: file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: Components V2'
+		},
+		modals: {
+			text: 'Partial',
+			details: 'Missing: select menus, file uploads, color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Partial',
 		userApps: 'Yes',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No',
-		componentsV2: 'No'
+		appEmoji: 'No'
 	},
 	{
 		name: 'Discord4J',
@@ -712,25 +751,26 @@ export const libs: Lib[] = [
 		gwVer: 10,
 		voiceVer: 'E2EE',
 		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: collapsibles, overflow menus, thumbnail sizes'
+		},
+		modals: {
+			text: 'Partial',
+			details: 'Missing: color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Yes',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes',
-		componentsV2: 'Yes'
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'JDA',
@@ -740,25 +780,32 @@ export const libs: Lib[] = [
 		gwVer: 10,
 		voiceVer: 'E2EE',
 		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		messageComponents: {
+			text: 'Partial, Has PRs',
+			urls: [
+				'https://github.com/discord-jda/JDA/pull/3165',
+				'https://github.com/discord-jda/JDA/pull/3174',
+				'https://github.com/discord-jda/JDA/pull/3181'
+			],
+			details: 'Missing: collapsibles, overflow menus, thumbnail sizes'
+		},
+		modals: {
+			text: 'Partial, Has PR',
+			url: 'https://github.com/discord-jda/JDA/pull/3183',
+			details: 'Missing: color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Yes',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes',
-		componentsV2: 'Yes'
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'Detritus',
@@ -767,26 +814,27 @@ export const libs: Lib[] = [
 		apiVer: 9,
 		gwVer: 9,
 		voiceVer: 5,
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Partial',
+		slashCommands: {
+			text: 'Partial',
+			details: 'Missing: autocomplete and perms v2 (in dev version), localization, file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: user/role/mentionable/channel selects, Components V2'
+		},
+		modals: 'No',
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Dev Version',
 		scheduledEvents: 'No',
 		timeouts: 'No',
-		modals: 'Dev Version',
-		permsv2: 'Dev Version',
 		automod: 'No',
-		localization: 'No',
 		forums: 'No',
 		monetization: 'No',
 		userApps: 'No',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No',
-		componentsV2: 'No'
+		appEmoji: 'No'
 	},
 	{
 		name: 'dfx',
@@ -796,25 +844,26 @@ export const libs: Lib[] = [
 		gwVer: 10,
 		voiceVer: '-',
 		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: collapsibles, overflow menus, thumbnail sizes'
+		},
+		modals: {
+			text: 'Partial',
+			details: 'Missing: file_types on file uploads, color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Partial',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes',
-		componentsV2: 'Yes'
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'discord.js',
@@ -824,25 +873,20 @@ export const libs: Lib[] = [
 		gwVer: 10,
 		voiceVer: 'E2EE',
 		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		messageComponents: 'Yes',
+		modals: 'Yes',
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Yes',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes',
-		componentsV2: 'Yes'
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'Discordeno',
@@ -851,26 +895,30 @@ export const libs: Lib[] = [
 		apiVer: 10,
 		gwVer: 10,
 		voiceVer: '-',
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		slashCommands: {
+			text: 'Partial, Dev Version',
+			details: 'Missing: file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial, Dev Version',
+			details: 'Missing: Components V2'
+		},
+		modals: {
+			text: 'Partial, Dev Version',
+			details: 'Missing: select menus, file uploads, color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Yes',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes',
-		componentsV2: 'Dev Version'
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'Dysnomia',
@@ -880,26 +928,30 @@ export const libs: Lib[] = [
 		apiVer: 10,
 		gwVer: 10,
 		voiceVer: 'E2EE',
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		slashCommands: {
+			text: 'Partial, Dev Version',
+			details: 'Missing: file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial, Dev Version',
+			details: 'Missing: collapsibles, overflow menus, thumbnail sizes'
+		},
+		modals: {
+			text: 'Partial, Dev Version',
+			details: 'Missing: file_types on file uploads, color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Yes',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes',
-		componentsV2: 'Yes'
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'effecord',
@@ -909,25 +961,20 @@ export const libs: Lib[] = [
 		gwVer: 10,
 		voiceVer: '-',
 		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		messageComponents: 'Yes',
+		modals: 'Yes',
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Yes',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes',
-		componentsV2: 'Yes'
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'Eris',
@@ -936,19 +983,24 @@ export const libs: Lib[] = [
 		apiVer: 10,
 		gwVer: 10,
 		voiceVer: 4,
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Dev Version',
+		slashCommands: {
+			text: 'Partial',
+			details: 'Missing: file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: user/role/mentionable/channel selects (in dev version), Components V2'
+		},
+		modals: {
+			text: 'Partial',
+			details: 'Missing: select menus, file uploads, color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: {
 			text: 'Has a PR',
@@ -960,8 +1012,7 @@ export const libs: Lib[] = [
 		},
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Dev Version',
-		componentsV2: 'No'
+		appEmoji: 'Dev Version'
 	},
 	{
 		name: 'Harmony',
@@ -970,26 +1021,30 @@ export const libs: Lib[] = [
 		apiVer: 9,
 		gwVer: 9,
 		voiceVer: 1,
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Partial',
+		slashCommands: {
+			text: 'Partial',
+			details: 'Missing: perms v2, localization, file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: user/role/mentionable/channel selects, Components V2'
+		},
+		modals: {
+			text: 'Partial',
+			details: 'Missing: select menus, file uploads, color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'No',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'No',
 		automod: 'No',
-		localization: 'No',
 		forums: 'Yes',
 		monetization: 'Partial',
 		userApps: 'No',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No',
-		componentsV2: 'No'
+		appEmoji: 'No'
 	},
 	{
 		name: 'Oceanic',
@@ -999,25 +1054,26 @@ export const libs: Lib[] = [
 		gwVer: 10,
 		voiceVer: 'E2EE',
 		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		messageComponents: {
+			text: 'Partial, Dev Version',
+			details: 'Missing: collapsibles, overflow menus, thumbnail sizes'
+		},
+		modals: {
+			text: 'Partial, Dev Version',
+			details: 'Missing: color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Yes',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes',
-		componentsV2: 'Yes'
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'Seyfert',
@@ -1027,25 +1083,20 @@ export const libs: Lib[] = [
 		gwVer: 10,
 		voiceVer: '-',
 		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		messageComponents: 'Yes',
+		modals: 'Yes',
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Yes',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes',
-		componentsV2: 'Yes'
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'SnowTransfer',
@@ -1055,25 +1106,20 @@ export const libs: Lib[] = [
 		gwVer: '-',
 		voiceVer: '-',
 		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		messageComponents: 'Yes',
+		modals: 'Yes',
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Yes',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes',
-		componentsV2: 'Yes'
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'Tiscord',
@@ -1082,26 +1128,30 @@ export const libs: Lib[] = [
 		apiVer: 10,
 		gwVer: 10,
 		voiceVer: '-',
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Partial',
+		slashCommands: {
+			text: 'Partial',
+			details: 'Missing: autocomplete, file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: user/role/mentionable/channel selects, Components V2'
+		},
+		modals: {
+			text: 'Partial',
+			details: 'Missing: select menus, file uploads, color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'No',
 		scheduledEvents: 'No',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'No',
-		localization: 'Yes',
 		forums: 'No',
 		monetization: 'No',
 		userApps: 'No',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No',
-		componentsV2: 'No'
+		appEmoji: 'No'
 	},
 	{
 		name: 'disgroove',
@@ -1111,25 +1161,26 @@ export const libs: Lib[] = [
 		gwVer: 10,
 		voiceVer: '-',
 		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: collapsibles, overflow menus, thumbnail sizes'
+		},
+		modals: {
+			text: 'Partial',
+			details: 'Missing: color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Yes',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes',
-		componentsV2: 'Yes'
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'Kord',
@@ -1138,19 +1189,24 @@ export const libs: Lib[] = [
 		apiVer: 10,
 		gwVer: 10,
 		voiceVer: 4,
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		slashCommands: {
+			text: 'Partial',
+			details: 'Missing: file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: collapsibles, overflow menus, thumbnail sizes'
+		},
+		modals: {
+			text: 'Partial',
+			details: 'Missing: file_types on file uploads, color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Yes',
 		userApps: 'Dev Version',
@@ -1159,8 +1215,7 @@ export const libs: Lib[] = [
 			url: 'https://github.com/kordlib/kord/pull/933'
 		},
 		forwarding: 'Yes',
-		appEmoji: 'Yes',
-		componentsV2: 'Yes'
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'Discordia',
@@ -1170,28 +1225,23 @@ export const libs: Lib[] = [
 		gwVer: 8,
 		voiceVer: 8,
 		slashCommands: 'No',
-		buttons: 'No',
-		selectMenus: 'No',
+		messageComponents: 'No',
+		modals: 'No',
 		threads: {
 			text: 'Has a PR',
 			url: 'https://github.com/SinisterRectus/Discordia/pull/418'
 		},
 		guildStickers: 'Yes',
 		contextMenus: 'No',
-		autocomplete: 'No',
 		scheduledEvents: 'No',
 		timeouts: 'Yes',
-		modals: 'No',
-		permsv2: 'No',
 		automod: 'No',
-		localization: 'No',
 		forums: 'No',
 		monetization: 'No',
 		userApps: 'No',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No',
-		componentsV2: 'No'
+		appEmoji: 'No'
 	},
 	{
 		name: 'Dimscord',
@@ -1200,26 +1250,30 @@ export const libs: Lib[] = [
 		apiVer: 10,
 		gwVer: 10,
 		voiceVer: 4,
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		slashCommands: {
+			text: 'Partial',
+			details: 'Missing: file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: collapsibles, overflow menus, thumbnail sizes'
+		},
+		modals: {
+			text: 'Partial',
+			details: 'Missing: file_types on file uploads, color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Partial',
 		monetization: 'Yes',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Partial',
-		appEmoji: 'Yes',
-		componentsV2: 'Yes'
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'DiscordPHP',
@@ -1229,25 +1283,20 @@ export const libs: Lib[] = [
 		gwVer: 10,
 		voiceVer: 'E2EE',
 		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		messageComponents: 'Yes',
+		modals: 'Yes',
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Yes',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes',
-		componentsV2: 'Yes'
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'Fenrir',
@@ -1256,26 +1305,30 @@ export const libs: Lib[] = [
 		apiVer: 10,
 		gwVer: 10,
 		voiceVer: '-',
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		slashCommands: {
+			text: 'Partial',
+			details: 'Missing: file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: Components V2'
+		},
+		modals: {
+			text: 'Partial',
+			details: 'Missing: select menus, file uploads, color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'No',
 		userApps: 'Yes',
 		polls: 'Partial',
 		forwarding: 'Partial',
-		appEmoji: 'Yes',
-		componentsV2: 'No'
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'RestCord',
@@ -1285,25 +1338,20 @@ export const libs: Lib[] = [
 		gwVer: '-',
 		voiceVer: '-',
 		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		messageComponents: 'Yes',
+		modals: 'Yes',
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Partial',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes',
-		componentsV2: 'Yes'
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'discord.http',
@@ -1313,25 +1361,26 @@ export const libs: Lib[] = [
 		gwVer: 10,
 		voiceVer: 'E2EE',
 		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		messageComponents: {
+			text: 'Partial, Dev Version',
+			details: 'Missing: collapsibles, overflow menus, thumbnail sizes'
+		},
+		modals: {
+			text: 'Partial, Dev Version',
+			details: 'Missing: color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Yes',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes',
-		componentsV2: 'Yes'
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'discord.py',
@@ -1340,26 +1389,40 @@ export const libs: Lib[] = [
 		apiVer: 10,
 		gwVer: 10,
 		voiceVer: 'E2EE',
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		slashCommands: {
+			text: 'Partial, Has PR',
+			url: 'https://github.com/Rapptz/discord.py/pull/10494',
+			details: 'Missing: file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial, Has PRs',
+			urls: [
+				'https://github.com/Rapptz/discord.py/pull/10563',
+				'https://github.com/Rapptz/discord.py/pull/10574',
+				'https://github.com/Rapptz/discord.py/pull/10581'
+			],
+			details: 'Missing: collapsibles, overflow menus, thumbnail sizes'
+		},
+		modals: {
+			text: 'Partial, Has PRs',
+			urls: [
+				'https://github.com/Rapptz/discord.py/pull/10494',
+				'https://github.com/Rapptz/discord.py/pull/10582'
+			],
+			details: 'Missing: file_types on file uploads, color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Yes',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes',
-		componentsV2: 'Yes'
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'disnake',
@@ -1369,26 +1432,36 @@ export const libs: Lib[] = [
 		apiVer: 10,
 		gwVer: 10,
 		voiceVer: 'E2EE',
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		slashCommands: {
+			text: 'Partial, Dev Version',
+			details: 'Missing: file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial, Has PRs',
+			urls: [
+				'https://github.com/DisnakeDev/disnake/pull/1649',
+				'https://github.com/DisnakeDev/disnake/pull/1652',
+				'https://github.com/DisnakeDev/disnake/pull/1653'
+			],
+			details: 'Missing: collapsibles, overflow menus, thumbnail sizes'
+		},
+		modals: {
+			text: 'Partial, Has PR',
+			url: 'https://github.com/DisnakeDev/disnake/pull/1654',
+			details: 'Missing: file_types on file uploads (in dev version), color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Yes',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes',
-		componentsV2: 'Yes',
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'hata',
@@ -1398,25 +1471,26 @@ export const libs: Lib[] = [
 		gwVer: 10,
 		voiceVer: 8,
 		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: collapsibles, overflow menus, thumbnail sizes'
+		},
+		modals: {
+			text: 'Partial',
+			details: 'Missing: color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Yes',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes',
-		componentsV2: 'Yes'
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'hikari',
@@ -1425,26 +1499,30 @@ export const libs: Lib[] = [
 		apiVer: 10,
 		gwVer: 10,
 		voiceVer: '-',
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		slashCommands: {
+			text: 'Partial',
+			details: 'Missing: file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: collapsibles, overflow menus, thumbnail sizes'
+		},
+		modals: {
+			text: 'Partial',
+			details: 'Missing: select menus, file uploads, color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Partial',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes',
-		componentsV2: 'Yes'
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'interactions.py',
@@ -1453,26 +1531,30 @@ export const libs: Lib[] = [
 		apiVer: 10,
 		gwVer: 10,
 		voiceVer: 4,
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		slashCommands: {
+			text: 'Partial',
+			details: 'Missing: file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: collapsibles, overflow menus, thumbnail sizes'
+		},
+		modals: {
+			text: 'Partial',
+			details: 'Missing: file_types on file uploads, color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Partial',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'No',
-		appEmoji: 'Yes',
-		componentsV2: 'Yes'
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'nextcord',
@@ -1482,19 +1564,24 @@ export const libs: Lib[] = [
 		apiVer: 10,
 		gwVer: 10,
 		voiceVer: 'E2EE',
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		slashCommands: {
+			text: 'Partial',
+			details: 'Missing: file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: collapsibles, overflow menus, thumbnail sizes'
+		},
+		modals: {
+			text: 'Partial',
+			details: 'Missing: file uploads, color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: {
 			text: 'Has a PR',
@@ -1503,8 +1590,7 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'No',
 		forwarding: 'Yes',
-		appEmoji: 'Yes',
-		componentsV2: 'Yes'
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'pycord',
@@ -1514,26 +1600,35 @@ export const libs: Lib[] = [
 		apiVer: 10,
 		gwVer: 10,
 		voiceVer: 'E2EE',
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		slashCommands: {
+			text: 'Partial, Dev Version',
+			details: 'Missing: file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial, Has PRs',
+			urls: [
+				'https://github.com/Pycord-Development/pycord/pull/3489',
+				'https://github.com/Pycord-Development/pycord/pull/3500'
+			],
+			details: 'Missing: thumbnail sizes (in dev version), collapsibles, overflow menus'
+		},
+		modals: {
+			text: 'Partial, Has PR',
+			url: 'https://github.com/Pycord-Development/pycord/pull/3545',
+			details: 'Missing: file_types on file uploads (in dev version), color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Yes',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes',
-		componentsV2: 'Yes'
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'Shoal',
@@ -1543,25 +1638,20 @@ export const libs: Lib[] = [
 		gwVer: 10,
 		voiceVer: 'E2EE',
 		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		messageComponents: 'Yes',
+		modals: 'Yes',
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Yes',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes',
-		componentsV2: 'Yes'
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'discorb',
@@ -1570,26 +1660,30 @@ export const libs: Lib[] = [
 		apiVer: 10,
 		gwVer: 10,
 		voiceVer: '-',
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Partial',
+		slashCommands: {
+			text: 'Partial',
+			details: 'Missing: file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: user/role/mentionable/channel selects, Components V2'
+		},
+		modals: {
+			text: 'Partial',
+			details: 'Missing: select menus, file uploads, color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Dev Version',
 		monetization: 'No',
 		userApps: 'No',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No',
-		componentsV2: 'No'
+		appEmoji: 'No'
 	},
 	{
 		name: 'discordrb',
@@ -1598,32 +1692,42 @@ export const libs: Lib[] = [
 		apiVer: 9,
 		gwVer: 9,
 		voiceVer: 4,
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		slashCommands: {
+			text: 'Partial, Has PRs',
+			urls: [
+				'https://github.com/shardlab/discordrb/pull/245',
+				'https://github.com/shardlab/discordrb/pull/472'
+			],
+			details: 'Missing: localization, file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial, Has PR',
+			url: 'https://github.com/shardlab/discordrb/pull/486',
+			details: 'Missing: collapsibles, overflow menus, thumbnail sizes'
+		},
+		modals: {
+			text: 'Partial, Has PRs',
+			urls: [
+				'https://github.com/shardlab/discordrb/pull/472',
+				'https://github.com/shardlab/discordrb/pull/486'
+			],
+			details: 'Missing: file_types on file uploads, color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'No',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Dev Version',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: {
 			text: 'Has a PR',
 			url: 'https://github.com/shardlab/discordrb/pull/334'
-		},
-		localization: {
-			text: 'Has a PR',
-			url: 'https://github.com/shardlab/discordrb/pull/245'
 		},
 		forums: 'Dev Version',
 		monetization: 'No',
 		userApps: 'Dev Version',
 		polls: 'Dev Version',
 		forwarding: 'Yes',
-		appEmoji: 'Yes',
-		componentsV2: 'Yes'
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'Serenity',
@@ -1632,26 +1736,32 @@ export const libs: Lib[] = [
 		apiVer: 10,
 		gwVer: 10,
 		voiceVer: 'E2EE',
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		slashCommands: {
+			text: 'Partial, Dev Version',
+			details: 'Missing: file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial, Has PR',
+			url: 'https://github.com/serenity-rs/serenity/pull/3666',
+			details: 'Missing: Components V2 (in dev version), collapsibles, overflow menus, thumbnail sizes'
+		},
+		modals: {
+			text: 'Partial, Has PR',
+			url: 'https://github.com/serenity-rs/serenity/pull/3666',
+			details: 'Missing: select menus and file uploads (in dev version), color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Partial',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes',
-		componentsV2: 'Dev Version'
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'Twilight',
@@ -1661,25 +1771,26 @@ export const libs: Lib[] = [
 		gwVer: 10,
 		voiceVer: 'E2EE',
 		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		messageComponents: {
+			text: 'Partial, Dev Version',
+			details: 'Missing: collapsibles, overflow menus, thumbnail sizes'
+		},
+		modals: {
+			text: 'Partial, Dev Version',
+			details: 'Missing: color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Yes',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes',
-		componentsV2: 'Yes'
+		appEmoji: 'Yes'
 	},
 	{
 		name: 'AckCord',
@@ -1688,26 +1799,27 @@ export const libs: Lib[] = [
 		apiVer: 9,
 		gwVer: 9,
 		voiceVer: '-',
-		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Partial',
+		slashCommands: {
+			text: 'Partial',
+			details: 'Missing: perms v2 and localization (in dev version), file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: user/role/mentionable/channel selects, Components V2'
+		},
+		modals: 'No',
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Dev Version',
-		permsv2: 'Dev Version',
 		automod: 'Dev Version',
-		localization: 'Dev Version',
 		forums: 'Dev Version',
 		monetization: 'Partial',
 		userApps: 'No',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No',
-		componentsV2: 'No'
+		appEmoji: 'No'
 	},
 	{
 		name: 'DiscordBM',
@@ -1717,24 +1829,25 @@ export const libs: Lib[] = [
 		gwVer: 10,
 		voiceVer: '-',
 		slashCommands: 'Yes',
-		buttons: 'Yes',
-		selectMenus: 'Yes',
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: collapsibles, overflow menus, thumbnail sizes'
+		},
+		modals: {
+			text: 'Partial',
+			details: 'Missing: color pickers'
+		},
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsv2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Yes',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes',
-		componentsV2: 'Yes'
+		appEmoji: 'Yes'
 	}
 ]

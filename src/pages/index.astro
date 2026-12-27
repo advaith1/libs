@@ -46,25 +46,20 @@ const langs = Array.from(new Set(libs.map(lib => lib.language).sort()))
 											<th>Gateway Version</th>
 											<th>Voice Version</th>
 											<th>Slash Commands</th>
-											<th>Buttons</th>
-											<th>Select Menus</th>
+											<th>Message Components</th>
+											<th>Modals</th>
 											<th>Threads</th>
 											<th>Guild Stickers</th>
 											<th>Context Menus</th>
-											<th>Autocomplete</th>
 											<th>Scheduled Events</th>
 											<th>Timeouts</th>
-											<th>Modals</th>
-											<th>Perms v2</th>
 											<th>AutoMod</th>
-											<th>Localization</th>
 											<th>Forums</th>
 											<th>Monetization</th>
 											<th>User Apps</th>
 											<th>Polls</th>
 											<th>Forwarding</th>
 											<th>App Emoji</th>
-											<th>Components V2</th>
 										</tr>
 									</thead>
 									<tbody>
@@ -81,25 +76,20 @@ const langs = Array.from(new Set(libs.map(lib => lib.language).sort()))
 													<Version version={lib.gwVer} />
 													<VoiceVersion version={lib.voiceVer} />
 													<Status status={lib.slashCommands} />
-													<Status status={lib.buttons} />
-													<Status status={lib.selectMenus} />
+													<Status status={lib.messageComponents} />
+													<Status status={lib.modals} />
 													<Status status={lib.threads} />
 													<Status status={lib.guildStickers} />
 													<Status status={lib.contextMenus} />
-													<Status status={lib.autocomplete} />
 													<Status status={lib.scheduledEvents} />
 													<Status status={lib.timeouts} />
-													<Status status={lib.modals} />
-													<Status status={lib.permsv2} />
 													<Status status={lib.automod} />
-													<Status status={lib.localization} />
 													<Status status={lib.forums} />
 													<Status status={lib.monetization} />
 													<Status status={lib.userApps} />
 													<Status status={lib.polls} />
 													<Status status={lib.forwarding} />
 													<Status status={lib.appEmoji} />
-													<Status status={lib.componentsV2} />
 												</tr>
 											))}
 									</tbody>

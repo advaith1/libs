@@ -32,6 +32,23 @@ a:hover {
 	color: #99e2ff
 }
 
+/* title tooltips need a mouse */
+@media (hover: hover) {
+	td[title] {
+		cursor: help;
+	}
+
+	.details {
+		text-decoration: underline dotted 1px color-mix(in srgb, currentColor 45%, transparent);
+		text-underline-offset: 0.2em;
+	}
+}
+
+td sup {
+	line-height: 0;
+	white-space: nowrap;
+}
+
 .red {
 	background-color: #a82426;
 }
