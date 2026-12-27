@@ -4,6 +4,8 @@ export type LinkableString = string | { text: string; url: string }
 
 export interface Lib {
 	name: string
+	fork?: boolean
+	deprecated?: boolean
 	url: string
 	language: string
 	apiVer: version

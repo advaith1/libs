@@ -7,6 +7,12 @@ import VoiceVersion from '../components/VoiceVersion.astro'
 import Status from '../components/Status.astro'
 
 import { libs } from '../../libs'
+import type { Lib } from '../types'
+
+const getDisplayName = ({ name, fork, deprecated }: Lib) => {
+	const emoji = [fork && '🍴', deprecated && '🪦'].filter(Boolean).join('')
+	return emoji ? `${name} ${emoji}` : name
+}
 
 const langs = Array.from(new Set(libs.map(lib => lib.language).sort()))
 ---
@@ -68,7 +74,7 @@ const langs = Array.from(new Set(libs.map(lib => lib.language).sort()))
 												<tr>
 													<td>
 														<a href={lib.url} target="_blank" rel="noopener">
-															{lib.name}
+															{getDisplayName(lib)}
 														</a>
 													</td>
 													<Version version={lib.apiVer} />
