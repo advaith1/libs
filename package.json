@@ -1,19 +1,17 @@
 {
   "name": "lib-comparison",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build && next export"
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
   },
   "dependencies": {
+    "astro": "^5.12.0",
     "bulma": "^0.9.4",
-    "next": "^13.4.10",
-    "react": "18.2.0",
-    "react-dom": "18.2.0",
-    "sass": "^1.63.6"
+    "sass": "1.77.8"
   },
   "devDependencies": {
-    "@types/node": "^18.16.19",
-    "@types/react": "^18.2.15",
-    "typescript": "^5.1.6"
-  }
+    "typescript": "^5.8.3"
+  },
+  "type": "module"
 }
