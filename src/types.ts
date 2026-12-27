@@ -26,4 +26,5 @@ export interface Lib {
 	polls: LinkableString
 	forwarding: LinkableString
 	appEmoji: LinkableString
+	search: LinkableString
 }

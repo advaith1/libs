@@ -35,7 +35,8 @@ export const libs: Lib[] = [
 		userApps: 'No',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No'
+		appEmoji: 'No',
+		search: 'No'
 	},
 	{
 		name: 'Orca',
@@ -64,7 +65,8 @@ export const libs: Lib[] = [
 		userApps: 'No',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No'
+		appEmoji: 'No',
+		search: 'No'
 	},
 	{
 		name: 'DisCatSharp',
@@ -96,7 +98,11 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: {
+			text: 'Partial',
+			details: 'Missing: mentions_role_id, replied_to_user_id'
+		}
 	},
 	{
 		name: 'Discord.Net',
@@ -128,7 +134,11 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: {
+			text: 'Partial',
+			details: 'Missing: has, embed, link and attachment filters'
+		}
 	},
 	{
 		name: 'DSharpPlus',
@@ -166,7 +176,11 @@ export const libs: Lib[] = [
 		userApps: 'Dev Version',
 		polls: 'Dev Version',
 		forwarding: 'Dev Version',
-		appEmoji: 'Dev Version'
+		appEmoji: 'Dev Version',
+		search: {
+			text: 'Has a PR',
+			url: 'https://github.com/DSharpPlus/DSharpPlus/pull/2487'
+		}
 	},
 	{
 		name: 'NetCord',
@@ -195,7 +209,11 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: {
+			text: 'Partial',
+			details: 'Missing: mentions_role_id, replied_to_user_id, replied_to_message_id'
+		}
 	},
 	{
 		name: 'Remora.Discord',
@@ -227,7 +245,8 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'No'
+		appEmoji: 'No',
+		search: 'No'
 	},
 	{
 		name: 'D++',
@@ -256,7 +275,8 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: 'Yes'
 	},
 	{
 		name: 'Discord++',
@@ -285,7 +305,8 @@ export const libs: Lib[] = [
 		userApps: 'No',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No'
+		appEmoji: 'No',
+		search: 'No'
 	},
 	{
 		name: 'DiscordCoreAPI',
@@ -317,7 +338,8 @@ export const libs: Lib[] = [
 		userApps: 'No',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No'
+		appEmoji: 'No',
+		search: 'No'
 	},
 	{
 		name: 'Sleepy Discord',
@@ -349,7 +371,8 @@ export const libs: Lib[] = [
 		userApps: 'No',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No'
+		appEmoji: 'No',
+		search: 'No'
 	},
 	{
 		name: 'discljord',
@@ -378,7 +401,8 @@ export const libs: Lib[] = [
 		userApps: 'No',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No'
+		appEmoji: 'No',
+		search: 'No'
 	},
 	{
 		name: 'discordcr',
@@ -407,7 +431,8 @@ export const libs: Lib[] = [
 		userApps: 'No',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No'
+		appEmoji: 'No',
+		search: 'No'
 	},
 	{
 		name: 'Mineral',
@@ -439,7 +464,8 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: 'Yes'
 	},
 	{
 		name: 'nyxx',
@@ -471,7 +497,8 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: 'Yes'
 	},
 	{
 		name: 'coxir',
@@ -497,7 +524,8 @@ export const libs: Lib[] = [
 		userApps: 'No',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No'
+		appEmoji: 'No',
+		search: 'No'
 	},
 	{
 		name: 'Nostrum',
@@ -529,7 +557,8 @@ export const libs: Lib[] = [
 		userApps: 'No',
 		polls: 'Yes',
 		forwarding: 'No',
-		appEmoji: 'Dev Version'
+		appEmoji: 'Dev Version',
+		search: 'No'
 	},
 	{
 		name: 'arikawa',
@@ -561,7 +590,11 @@ export const libs: Lib[] = [
 		userApps: 'No',
 		polls: 'Dev Version',
 		forwarding: 'Yes',
-		appEmoji: 'No'
+		appEmoji: 'No',
+		search: {
+			text: 'Partial',
+			details: 'Missing: limit, slop, multiple values per filter, author_type, mentions_role_id, mention_everyone, replied_to_user_id, replied_to_message_id, pinned, embed, link and attachment filters'
+		}
 	},
 	{
 		name: 'DiscordGo',
@@ -593,7 +626,11 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: {
+			text: 'Has a PR',
+			url: 'https://github.com/bwmarrin/discordgo/pull/1711'
+		}
 	},
 	{
 		name: 'disgo',
@@ -616,7 +653,8 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: 'Yes'
 	},
 	{
 		name: 'Postcord',
@@ -645,7 +683,8 @@ export const libs: Lib[] = [
 		userApps: 'No',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No'
+		appEmoji: 'No',
+		search: 'No'
 	},
 	{
 		name: 'Calamity',
@@ -677,7 +716,8 @@ export const libs: Lib[] = [
 		userApps: 'No',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No'
+		appEmoji: 'No',
+		search: 'No'
 	},
 	{
 		name: 'discord-haskell',
@@ -709,7 +749,8 @@ export const libs: Lib[] = [
 		userApps: 'No',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No'
+		appEmoji: 'No',
+		search: 'No'
 	},
 	{
 		name: 'discord.jar',
@@ -741,7 +782,8 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No'
+		appEmoji: 'No',
+		search: 'No'
 	},
 	{
 		name: 'Discord4J',
@@ -770,7 +812,8 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: 'Yes'
 	},
 	{
 		name: 'JDA',
@@ -805,7 +848,8 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: 'Yes'
 	},
 	{
 		name: 'Detritus',
@@ -834,7 +878,11 @@ export const libs: Lib[] = [
 		userApps: 'No',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No'
+		appEmoji: 'No',
+		search: {
+			text: 'Partial',
+			details: 'Missing: slop, author_type, mentions_role_id, mention_everyone, replied_to_user_id, replied_to_message_id, pinned, embed and link filters, sorting'
+		}
 	},
 	{
 		name: 'dfx',
@@ -863,7 +911,8 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: 'Yes'
 	},
 	{
 		name: 'discord.js',
@@ -886,7 +935,8 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: 'Yes'
 	},
 	{
 		name: 'Discordeno',
@@ -918,7 +968,8 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: 'Dev Version'
 	},
 	{
 		name: 'Dysnomia',
@@ -951,7 +1002,8 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: 'Dev Version'
 	},
 	{
 		name: 'effecord',
@@ -974,7 +1026,8 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: 'No'
 	},
 	{
 		name: 'Eris',
@@ -1012,7 +1065,8 @@ export const libs: Lib[] = [
 		},
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Dev Version'
+		appEmoji: 'Dev Version',
+		search: 'No'
 	},
 	{
 		name: 'Harmony',
@@ -1044,7 +1098,8 @@ export const libs: Lib[] = [
 		userApps: 'No',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No'
+		appEmoji: 'No',
+		search: 'No'
 	},
 	{
 		name: 'Oceanic',
@@ -1073,7 +1128,11 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: {
+			text: 'Partial',
+			details: 'Missing: limit, slop, author_type, mentions_role_id, mention_everyone, replied_to_user_id, replied_to_message_id, embed, link and attachment filters'
+		}
 	},
 	{
 		name: 'Seyfert',
@@ -1096,7 +1155,8 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: 'Yes'
 	},
 	{
 		name: 'SnowTransfer',
@@ -1119,7 +1179,8 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: 'Yes'
 	},
 	{
 		name: 'Tiscord',
@@ -1151,7 +1212,8 @@ export const libs: Lib[] = [
 		userApps: 'No',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No'
+		appEmoji: 'No',
+		search: 'No'
 	},
 	{
 		name: 'disgroove',
@@ -1180,7 +1242,8 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: 'Yes'
 	},
 	{
 		name: 'Kord',
@@ -1215,7 +1278,8 @@ export const libs: Lib[] = [
 			url: 'https://github.com/kordlib/kord/pull/933'
 		},
 		forwarding: 'Yes',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: 'No'
 	},
 	{
 		name: 'Discordia',
@@ -1241,7 +1305,8 @@ export const libs: Lib[] = [
 		userApps: 'No',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No'
+		appEmoji: 'No',
+		search: 'No'
 	},
 	{
 		name: 'Dimscord',
@@ -1273,7 +1338,8 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Partial',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: 'No'
 	},
 	{
 		name: 'DiscordPHP',
@@ -1296,7 +1362,8 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: 'Yes'
 	},
 	{
 		name: 'Fenrir',
@@ -1328,7 +1395,8 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Partial',
 		forwarding: 'Partial',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: 'No'
 	},
 	{
 		name: 'RestCord',
@@ -1351,7 +1419,8 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: 'Yes'
 	},
 	{
 		name: 'discord.http',
@@ -1380,7 +1449,8 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: 'Yes'
 	},
 	{
 		name: 'discord.py',
@@ -1422,7 +1492,11 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: {
+			text: 'Has a PR',
+			url: 'https://github.com/Rapptz/discord.py/pull/10518'
+		}
 	},
 	{
 		name: 'disnake',
@@ -1461,7 +1535,11 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: {
+			text: 'Has a PR',
+			url: 'https://github.com/DisnakeDev/disnake/pull/1522'
+		}
 	},
 	{
 		name: 'hata',
@@ -1490,7 +1568,11 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: {
+			text: 'Partial',
+			details: 'Missing: mentions_role_id, replied_to_user_id, replied_to_message_id'
+		}
 	},
 	{
 		name: 'hikari',
@@ -1522,7 +1604,8 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: 'Yes'
 	},
 	{
 		name: 'interactions.py',
@@ -1554,7 +1637,8 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'No',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: 'No'
 	},
 	{
 		name: 'nextcord',
@@ -1590,7 +1674,8 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'No',
 		forwarding: 'Yes',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: 'No'
 	},
 	{
 		name: 'pycord',
@@ -1628,7 +1713,11 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: {
+			text: 'Has a PR',
+			url: 'https://github.com/Pycord-Development/pycord/pull/3160'
+		}
 	},
 	{
 		name: 'Shoal',
@@ -1651,7 +1740,8 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: 'Yes'
 	},
 	{
 		name: 'discorb',
@@ -1683,7 +1773,8 @@ export const libs: Lib[] = [
 		userApps: 'No',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No'
+		appEmoji: 'No',
+		search: 'No'
 	},
 	{
 		name: 'discordrb',
@@ -1727,7 +1818,8 @@ export const libs: Lib[] = [
 		userApps: 'Dev Version',
 		polls: 'Dev Version',
 		forwarding: 'Yes',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: 'Dev Version'
 	},
 	{
 		name: 'Serenity',
@@ -1761,7 +1853,8 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: 'No'
 	},
 	{
 		name: 'Twilight',
@@ -1790,7 +1883,8 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: 'Dev Version'
 	},
 	{
 		name: 'AckCord',
@@ -1819,7 +1913,8 @@ export const libs: Lib[] = [
 		userApps: 'No',
 		polls: 'No',
 		forwarding: 'No',
-		appEmoji: 'No'
+		appEmoji: 'No',
+		search: 'No'
 	},
 	{
 		name: 'DiscordBM',
@@ -1848,6 +1943,7 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: 'Yes'
+		appEmoji: 'Yes',
+		search: 'Yes'
 	}
 ]
