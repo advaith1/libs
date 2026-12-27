@@ -590,8 +590,8 @@ export const libs: Lib[] = [
 		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Dev Version',
-		userApps: 'Dev Version',
-		polls: 'Dev Version',
+		userApps: 'Yes',
+		polls: 'Yes',
 		forwarding: 'No',
 		appEmoji: 'Dev Version',
 		componentsV2: 'Yes'
