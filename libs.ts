@@ -1406,10 +1406,7 @@ export const libs: Lib[] = [
 		language: 'PHP',
 		apiVer: 10,
 		gwVer: 10,
-		voiceVer: {
-			text: 'Yes',
-			url: 'https://github.com/discord-php/DiscordPHP-Voice'
-		},
+		voiceVer: 'E2EE',
 		slashCommands: 'Yes',
 		buttons: 'Yes',
 		selectMenus: 'Yes',
