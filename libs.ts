@@ -67,7 +67,7 @@ export const libs: Lib[] = [
 		language: 'C#',
 		apiVer: 10,
 		gwVer: 10,
-		voiceVer: 4,
+		voiceVer: 'E2EE',
 		slashCommands: 'Yes',
 		buttons: 'Yes',
 		selectMenus: 'Yes',
@@ -95,7 +95,7 @@ export const libs: Lib[] = [
 		language: 'C#',
 		apiVer: 10,
 		gwVer: 10,
-		voiceVer: '3',
+		voiceVer: 'E2EE',
 		slashCommands: 'Yes',
 		buttons: 'Yes',
 		selectMenus: 'Yes',
@@ -123,7 +123,7 @@ export const libs: Lib[] = [
 		language: 'C#',
 		apiVer: 10,
 		gwVer: 10,
-		voiceVer: 4,
+		voiceVer: 'E2EE (Dev Version)',
 		slashCommands: 'Yes',
 		buttons: 'Yes',
 		selectMenus: 'Yes',
@@ -151,7 +151,7 @@ export const libs: Lib[] = [
 		language: 'C#',
 		apiVer: 10,
 		gwVer: 10,
-		voiceVer: 8,
+		voiceVer: 'E2EE',
 		slashCommands: 'Yes',
 		buttons: 'Yes',
 		selectMenus: 'Yes',
@@ -197,15 +197,16 @@ export const libs: Lib[] = [
 		monetization: 'Partial',
 		userApps: 'Yes',
 		polls: 'Yes',
-		forwarding: 'No',
-		appEmoji: 'No',
-		componentsV2: {
+		forwarding: 'Yes',
+		appEmoji: {
 			text: 'Has a PR',
-			url: 'https://github.com/Remora/Remora.Discord/pull/349'
-		}
+			url: 'https://github.com/Remora/Remora.Discord/pull/338'
+		},
+		componentsV2: 'Yes'
 	},
 	{
-		name: 'aegis.cpp 🪦',
+		name: 'aegis.cpp',
+		deprecated: true,
 		url: 'https://github.com/zeroxs/aegis.cpp',
 		language: 'C++',
 		apiVer: 6,
@@ -601,7 +602,7 @@ export const libs: Lib[] = [
 		language: 'Go',
 		apiVer: 10,
 		gwVer: 10,
-		voiceVer: 4,
+		voiceVer: 'E2EE',
 		slashCommands: 'Yes',
 		buttons: 'Yes',
 		selectMenus: 'Yes',
@@ -621,10 +622,11 @@ export const libs: Lib[] = [
 		polls: 'Yes',
 		forwarding: 'Yes',
 		appEmoji: 'Yes',
-		componentsV2: 'Dev Version'
+		componentsV2: 'Yes'
 	},
 	{
-		name: 'Disgord 🪦',
+		name: 'Disgord',
+		deprecated: true,
 		url: 'https://github.com/andersfylling/disgord',
 		language: 'Go',
 		apiVer: 9,
@@ -736,7 +738,8 @@ export const libs: Lib[] = [
 		componentsV2: 'No'
 	},
 	{
-		name: 'catnip 🪦',
+		name: 'catnip',
+		deprecated: true,
 		url: 'https://github.com/mewna/catnip',
 		language: 'Java',
 		apiVer: 9,
@@ -798,13 +801,13 @@ export const libs: Lib[] = [
 		name: 'Discord4J',
 		url: 'https://github.com/Discord4J/Discord4J',
 		language: 'Java',
-		apiVer: '10',
-		gwVer: '10',
-		voiceVer: 4,
+		apiVer: 10,
+		gwVer: 10,
+		voiceVer: 'E2EE',
 		slashCommands: 'Yes',
 		buttons: 'Yes',
 		selectMenus: 'Yes',
-		threads: 'Dev Version',
+		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
 		autocomplete: 'Yes',
@@ -814,16 +817,17 @@ export const libs: Lib[] = [
 		permsv2: 'Yes',
 		automod: 'Yes',
 		localization: 'Yes',
-		forums: 'Dev Version',
-		monetization: 'Dev Version',
-		userApps: 'Dev Version',
-		polls: 'Dev Version',
-		forwarding: 'No',
-		appEmoji: 'Dev Version',
+		forums: 'Yes',
+		monetization: 'Yes',
+		userApps: 'Yes',
+		polls: 'Yes',
+		forwarding: 'Yes',
+		appEmoji: 'Yes',
 		componentsV2: 'Yes'
 	},
 	{
-		name: 'Javacord 🪦',
+		name: 'Javacord',
+		deprecated: true,
 		url: 'https://github.com/Javacord/Javacord',
 		language: 'Java',
 		apiVer: 10,
@@ -859,7 +863,7 @@ export const libs: Lib[] = [
 		language: 'Java',
 		apiVer: 10,
 		gwVer: 10,
-		voiceVer: 8,
+		voiceVer: 'E2EE',
 		slashCommands: 'Yes',
 		buttons: 'Yes',
 		selectMenus: 'Yes',
@@ -874,15 +878,12 @@ export const libs: Lib[] = [
 		automod: 'Yes',
 		localization: 'Yes',
 		forums: 'Yes',
-		monetization: 'Partial',
+		monetization: 'Yes',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
 		appEmoji: 'Yes',
-		componentsV2: {
-			text: 'Has a PR',
-			url: 'https://github.com/discord-jda/JDA/pull/2809'
-		}
+		componentsV2: 'Yes'
 	},
 	{
 		name: 'Detritus',
@@ -918,7 +919,7 @@ export const libs: Lib[] = [
 		language: 'JavaScript',
 		apiVer: 10,
 		gwVer: 10,
-		voiceVer: "-",
+		voiceVer: '-',
 		slashCommands: 'Yes',
 		buttons: 'Yes',
 		selectMenus: 'Yes',
@@ -946,7 +947,7 @@ export const libs: Lib[] = [
 		language: 'JavaScript',
 		apiVer: 10,
 		gwVer: 10,
-		voiceVer: 4,
+		voiceVer: 'E2EE',
 		slashCommands: 'Yes',
 		buttons: 'Yes',
 		selectMenus: 'Yes',
@@ -1025,12 +1026,13 @@ export const libs: Lib[] = [
 		componentsV2: 'No'
 	},
 	{
-		name: 'Dysnomia 🍴',
+		name: 'Dysnomia',
+		fork: true,
 		url: 'https://github.com/projectdysnomia/dysnomia',
 		language: 'JavaScript',
 		apiVer: 10,
 		gwVer: 10,
-		voiceVer: 8,
+		voiceVer: 'E2EE',
 		slashCommands: 'Yes',
 		buttons: 'Yes',
 		selectMenus: 'Yes',
@@ -1120,7 +1122,7 @@ export const libs: Lib[] = [
 		language: 'JavaScript',
 		apiVer: 10,
 		gwVer: 10,
-		voiceVer: 4,
+		voiceVer: 'E2EE',
 		slashCommands: 'Yes',
 		buttons: 'Yes',
 		selectMenus: 'Yes',
@@ -1228,6 +1230,7 @@ export const libs: Lib[] = [
 	},
 	{
 		name: 'Discall',
+		deprecated: true,
 		url: 'https://github.com/Discall-Development/Discall',
 		language: 'JavaScript',
 		apiVer: 10,
@@ -1280,7 +1283,7 @@ export const libs: Lib[] = [
 		polls: 'Yes',
 		forwarding: 'Yes',
 		appEmoji: 'Yes',
-		componentsV2: 'No'
+		componentsV2: 'Yes'
 	},
 	{
 		name: 'Discord.jl',
@@ -1340,18 +1343,9 @@ export const libs: Lib[] = [
 			text: 'Has a PR',
 			url: 'https://github.com/kordlib/kord/pull/933'
 		},
-		forwarding: {
-			text: 'Has a PR',
-			url: 'https://github.com/kordlib/kord/pull/972'
-		},
-		appEmoji: {
-			text: 'Has a PR',
-			url: 'https://github.com/kordlib/kord/pull/973'
-		},
-		componentsV2: {
-			text: 'Has a PR',
-			url: 'https://github.com/kordlib/kord/pull/1000'
-		}
+		forwarding: 'Yes',
+		appEmoji: 'Dev Version',
+		componentsV2: 'Yes'
 	},
 	{
 		name: 'Discordia',
@@ -1418,7 +1412,7 @@ export const libs: Lib[] = [
 		language: 'PHP',
 		apiVer: 10,
 		gwVer: 10,
-		voiceVer: 1,
+		voiceVer: 8,
 		slashCommands: 'Yes',
 		buttons: 'Yes',
 		selectMenus: 'Yes',
@@ -1433,11 +1427,8 @@ export const libs: Lib[] = [
 		automod: 'Yes',
 		localization: 'Yes',
 		forums: 'Yes',
-		monetization: {
-			text: 'Has a PR',
-			url: 'https://github.com/discord-php/DiscordPHP/pull/1186'
-		},
-		userApps: 'No',
+		monetization: 'Yes',
+		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
 		appEmoji: 'Yes',
@@ -1533,7 +1524,7 @@ export const libs: Lib[] = [
 		language: 'Python',
 		apiVer: 10,
 		gwVer: 10,
-		voiceVer: 4,
+		voiceVer: 'E2EE',
 		slashCommands: 'Yes',
 		buttons: 'Yes',
 		selectMenus: 'Yes',
@@ -1553,18 +1544,16 @@ export const libs: Lib[] = [
 		polls: 'Yes',
 		forwarding: 'Yes',
 		appEmoji: 'Yes',
-		componentsV2: {
-			text: 'Has a PR',
-			url: 'https://github.com/Rapptz/discord.py/pull/10166'
-		}
+		componentsV2: 'Yes'
 	},
 	{
-		name: 'disnake 🍴',
+		name: 'disnake',
+		fork: true,
 		url: 'https://github.com/DisnakeDev/disnake',
 		language: 'Python',
 		apiVer: 10,
 		gwVer: 10,
-		voiceVer: 4,
+		voiceVer: 'E2EE',
 		slashCommands: 'Yes',
 		buttons: 'Yes',
 		selectMenus: 'Yes',
@@ -1583,17 +1572,13 @@ export const libs: Lib[] = [
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
-		appEmoji: {
-			text: 'Has a PR',
-			url: 'https://github.com/DisnakeDev/disnake/pull/1224'
-		},
-		componentsV2: {
-			text: 'Has a PR',
-			url: 'https://github.com/DisnakeDev/disnake/pull/1294'
-		}
+		appEmoji: 'Yes',
+		componentsV2: 'Yes',
 	},
 	{
-		name: 'enhanced-discord.py 🍴🪦',
+		name: 'enhanced-discord.py',
+		fork: true,
+		deprecated: true,
 		url: 'https://github.com/iDevision/enhanced-discord.py',
 		language: 'Python',
 		apiVer: 8,
@@ -1705,7 +1690,8 @@ export const libs: Lib[] = [
 		componentsV2: 'No'
 	},
 	{
-		name: 'NAFF 🪦',
+		name: 'NAFF',
+		deprecated: true,
 		url: 'https://github.com/NAFTeam/NAFF',
 		language: 'Python',
 		apiVer: 10,
@@ -1733,7 +1719,8 @@ export const libs: Lib[] = [
 		componentsV2: 'No'
 	},
 	{
-		name: 'nextcord 🍴',
+		name: 'nextcord',
+		fork: true,
 		url: 'https://github.com/nextcord/nextcord',
 		language: 'Python',
 		apiVer: 10,
@@ -1767,12 +1754,13 @@ export const libs: Lib[] = [
 		componentsV2: 'No'
 	},
 	{
-		name: 'pycord 🍴',
+		name: 'pycord',
+		fork: true,
 		url: 'https://github.com/Pycord-Development/pycord',
 		language: 'Python',
 		apiVer: 10,
 		gwVer: 10,
-		voiceVer: 4,
+		voiceVer: 8,
 		slashCommands: 'Yes',
 		buttons: 'Yes',
 		selectMenus: 'Yes',
@@ -1790,15 +1778,9 @@ export const libs: Lib[] = [
 		monetization: 'Yes',
 		userApps: 'Yes',
 		polls: 'Yes',
-		forwarding: {
-			text: 'Has a PR',
-			url: 'https://github.com/Pycord-Development/pycord/pull/2598'
-		},
-		appEmoji: 'Dev Version',
-		componentsV2: {
-			text: 'Has a PR',
-			url: 'https://github.com/Pycord-Development/pycord/pull/2707'
-		}
+		forwarding: 'Yes',
+		appEmoji: 'Yes',
+		componentsV2: 'Yes'
 	},
 	{
 		name: 'discorb',
@@ -1844,7 +1826,7 @@ export const libs: Lib[] = [
 			url: 'https://github.com/shardlab/discordrb/pull/272'
 		},
 		contextMenus: 'Yes',
-		autocomplete: 'No',
+		autocomplete: 'Dev Version',
 		scheduledEvents: {
 			text: 'Has a PR',
 			url: 'https://github.com/shardlab/discordrb/pull/152'
@@ -1852,7 +1834,10 @@ export const libs: Lib[] = [
 		timeouts: 'Yes',
 		modals: 'Yes',
 		permsv2: 'Dev Version',
-		automod: 'No',
+		automod: {
+			text: 'Has a PR',
+			url: 'https://github.com/shardlab/discordrb/pull/334'
+		},
 		localization: {
 			text: 'Has a PR',
 			url: 'https://github.com/shardlab/discordrb/pull/245'
@@ -1861,9 +1846,18 @@ export const libs: Lib[] = [
 		monetization: 'No',
 		userApps: 'No',
 		polls: 'No',
-		forwarding: 'No',
-		appEmoji: 'No',
-		componentsV2: 'No'
+		forwarding: {
+			text: 'Has a PR',
+			url: 'https://github.com/shardlab/discordrb/pull/340'
+		},
+		appEmoji: {
+			text: 'Has a PR',
+			url: 'https://github.com/shardlab/discordrb/pull/314'
+		},
+		componentsV2: {
+			text: 'Has a PR',
+			url: 'https://github.com/shardlab/discordrb/pull/297'
+		}
 	},
 	{
 		name: 'discord-rs',
@@ -1919,10 +1913,7 @@ export const libs: Lib[] = [
 		polls: 'Yes',
 		forwarding: 'Partial',
 		appEmoji: 'Yes',
-		componentsV2: {
-			text: 'Has a PR',
-			url: 'https://github.com/serenity-rs/serenity/pull/3123'
-		}
+		componentsV2: 'Dev Version'
 	},
 	{
 		name: 'Twilight',
@@ -1950,10 +1941,7 @@ export const libs: Lib[] = [
 		polls: 'Yes',
 		forwarding: 'Yes',
 		appEmoji: 'Yes',
-		componentsV2: {
-			text: 'Has a PR',
-			url: 'https://github.com/twilight-rs/twilight/pull/2422'
-		}
+		componentsV2: 'Yes'
 	},
 	{
 		name: 'AckCord',
@@ -2007,12 +1995,14 @@ export const libs: Lib[] = [
 		monetization: 'Yes',
 		userApps: 'Yes',
 		polls: 'Yes',
-		forwarding: 'No',
-		appEmoji: 'No',
-		componentsV2: 'No'
+		forwarding: 'Yes',
+		appEmoji: 'Yes',
+		componentsV2: 'Yes'
 	},
 	{
-		name: 'Swiftcord 🍴🪦',
+		name: 'Swiftcord',
+		fork: true,
+		deprecated: true,
 		url: 'https://github.com/SketchMaster2001/Swiftcord',
 		language: 'Swift',
 		apiVer: 9,
@@ -2040,7 +2030,8 @@ export const libs: Lib[] = [
 		componentsV2: 'No'
 	},
 	{
-		name: 'SwiftDiscord 🪦',
+		name: 'SwiftDiscord',
+		deprecated: true,
 		url: 'https://github.com/nuclearace/SwiftDiscord',
 		language: 'Swift',
 		apiVer: '6 stable, 8 dev',
