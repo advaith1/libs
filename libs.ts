@@ -31,7 +31,7 @@ export const libs: Lib[] = [
 		polls: 'No',
 		forwarding: 'No',
 		appEmoji: 'No',
-		componentsV2: 'No'
+		componentsV2: 'Yes'
 	},
 	{
 		name: 'Orca',
@@ -627,13 +627,13 @@ export const libs: Lib[] = [
 		apiVer: 10,
 		gwVer: 9,
 		voiceVer: '-',
-		slashCommands: 'Yes',
+		slashCommands: 'Partial',
 		buttons: 'Yes',
 		selectMenus: 'Partial',
 		threads: 'No',
 		guildStickers: 'No',
 		contextMenus: 'No',
-		autocomplete: 'Yes',
+		autocomplete: 'Partial',
 		scheduledEvents: 'No',
 		timeouts: 'No',
 		modals: 'Yes',
@@ -809,7 +809,7 @@ export const libs: Lib[] = [
 		automod: 'Yes',
 		localization: 'Yes',
 		forums: 'Yes',
-		monetization: 'Yes',
+		monetization: 'Partial',
 		userApps: 'Yes',
 		polls: 'Yes',
 		forwarding: 'Yes',
