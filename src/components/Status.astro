@@ -9,17 +9,28 @@ const statusColors = {
 interface Props {
 	status: LinkableString
 }
+
 const { status } = Astro.props
+const { text, url, urls, details } = typeof status === 'string' ? { text: status } : status
 ---
 
-{
-	typeof status === 'string' ? (
-		<td class={statusColors[status] ?? 'yellow'}>{status}</td>
+<td class={statusColors[text] ?? 'yellow'} title={details}>
+	{url ? (
+		<a class:list={{ details }} href={url} target="_blank" rel="noopener">
+			{text}
+		</a>
+	) : details ? (
+		<span class="details">{text}</span>
 	) : (
-		<td class={statusColors[status.text] ?? 'yellow'}>
-			<a href={status.url} target="_blank" rel="noopener">
-				{status.text}
-			</a>
-		</td>
-	)
-}
+		text
+	)}
+	{urls && (
+		<sup>
+			{urls.map((link, i) => (
+				<a href={link} target="_blank" rel="noopener">
+					{i + 1}
+				</a>
+			))}
+		</sup>
+	)}
+</td>
