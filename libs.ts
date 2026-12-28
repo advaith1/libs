@@ -1298,7 +1298,7 @@ export const libs: Lib[] = [
 		timeouts: 'Yes',
 		modals: 'Yes',
 		permsV2: 'Yes',
-		autoMod: 'Yes',
+		automod: 'Yes',
 		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Yes',
