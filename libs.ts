@@ -1834,7 +1834,6 @@ export const libs: Lib[] = [
 		},
 		messageComponents: {
 			text: 'Partial',
-			url: 'https://github.com/Adrian-W-J/DiscordRuby/blob/main/docs/messages.md#components-v2',
 			details: 'Missing: collapsibles, overflow menus, thumbnail sizes'
 		},
 		modals: {
@@ -1850,10 +1849,7 @@ export const libs: Lib[] = [
 		forums: 'Partial',
 		monetization: 'Partial',
 		userApps: 'Yes',
-		polls: {
-			text: 'Yes',
-			url: 'https://github.com/Adrian-W-J/DiscordRuby/blob/main/test/rest_contract_test.rb'
-		},
+		polls: 'Yes',
 		forwarding: 'Yes',
 		appEmoji: 'Yes',
 		search: 'No'
