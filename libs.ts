@@ -1281,41 +1281,29 @@ export const libs: Lib[] = [
 		appEmoji: 'Yes',
 		search: 'No'
 	},
-	{
+{
 		name: 'discord.lua',
 		url: 'https://github.com/filispeen/discord.lua',
 		language: 'Lua',
 		apiVer: 10,
 		gwVer: 10,
-		voiceVer: 'E2EE (Dev Version)',
-		slashCommands: {
-			text: 'Partial',
-			details: 'Missing: file_types on attachment options'
-		},
-		messageComponents: {
-			text: 'Partial',
-			details: 'Missing: collapsibles, overflow menus, thumbnail sizes'
-		},
-		modals: {
-			text: 'Partial',
-			details: 'Missing: file_types on file uploads, color pickers'
-		},
+		voiceVer: 'E2EE',
+		slashCommands: 'Yes',
+		messageComponents: 'Yes',
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
+		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		automod: 'Yes',
+		modals: 'Yes',
+		permsV2: 'Yes',
+		autoMod: 'Yes',
+		localization: 'Yes',
 		forums: 'Yes',
-		monetization: {
-			text: 'Partial',
-			details: 'Missing: fetching a single entitlement, entitlements on interactions'
-		},
+		monetization: 'Yes',
 		userApps: 'Yes',
-		polls: 'Yes',
-		forwarding: 'Yes',
-		appEmoji: 'Yes',
-		search: 'No'
+		search: 'Yes',
 	},
 	{
 		name: 'Discordia',
