@@ -1281,7 +1281,7 @@ export const libs: Lib[] = [
 		appEmoji: 'Yes',
 		search: 'No'
 	},
-{
+	{
 		name: 'discord.lua',
 		url: 'https://github.com/filispeen/discord.lua',
 		language: 'Lua',
@@ -1290,20 +1290,20 @@ export const libs: Lib[] = [
 		voiceVer: 'E2EE',
 		slashCommands: 'Yes',
 		messageComponents: 'Yes',
+		modals: 'Yes',
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
-		autocomplete: 'Yes',
 		scheduledEvents: 'Yes',
 		timeouts: 'Yes',
-		modals: 'Yes',
-		permsV2: 'Yes',
 		automod: 'Yes',
-		localization: 'Yes',
 		forums: 'Yes',
 		monetization: 'Yes',
 		userApps: 'Yes',
-		search: 'Yes',
+		polls: 'Yes',
+		forwarding: 'Yes',
+		appEmoji: 'Yes',
+		search: 'Yes'
 	},
 	{
 		name: 'Discordia',
