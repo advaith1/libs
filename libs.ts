@@ -1573,14 +1573,8 @@ export const libs: Lib[] = [
 		gwVer: 10,
 		voiceVer: 8,
 		slashCommands: 'Yes',
-		messageComponents: {
-			text: 'Partial',
-			details: 'Missing: collapsibles, overflow menus, thumbnail sizes'
-		},
-		modals: {
-			text: 'Partial',
-			details: 'Missing: color pickers'
-		},
+		messageComponents: 'Yes',
+		modals: 'Yes',
 		threads: 'Yes',
 		guildStickers: 'Yes',
 		contextMenus: 'Yes',
@@ -1593,10 +1587,7 @@ export const libs: Lib[] = [
 		polls: 'Yes',
 		forwarding: 'Yes',
 		appEmoji: 'Yes',
-		search: {
-			text: 'Partial',
-			details: 'Missing: mentions_role_id, replied_to_user_id, replied_to_message_id'
-		}
+		search: 'Yes'
 	},
 	{
 		name: 'hikari',
