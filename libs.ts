@@ -1837,6 +1837,39 @@ export const libs: Lib[] = [
 		search: 'Dev Version'
 	},
 	{
+		name: 'DiscordRuby',
+		url: 'https://github.com/Adrian-W-J/DiscordRuby',
+		language: 'Ruby',
+		apiVer: 10,
+		gwVer: 10,
+		voiceVer: '-',
+		slashCommands: {
+			text: 'Partial',
+			details: 'Missing: file_types on attachment options'
+		},
+		messageComponents: {
+			text: 'Partial',
+			details: 'Missing: collapsibles, overflow menus, thumbnail sizes'
+		},
+		modals: {
+			text: 'Partial',
+			details: 'Missing: color pickers'
+		},
+		threads: 'Yes',
+		guildStickers: 'Partial',
+		contextMenus: 'Yes',
+		scheduledEvents: 'Yes',
+		timeouts: 'Yes',
+		automod: 'Yes',
+		forums: 'Partial',
+		monetization: 'Partial',
+		userApps: 'Yes',
+		polls: 'Yes',
+		forwarding: 'Yes',
+		appEmoji: 'Yes',
+		search: 'No'
+	},
+	{
 		name: 'Serenity',
 		url: 'https://github.com/serenity-rs/serenity',
 		language: 'Rust',
