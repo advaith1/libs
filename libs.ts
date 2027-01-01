@@ -6,6 +6,30 @@ import type { Lib } from './src/types'
 
 export const libs: Lib[] = [
 	{
+		name: 'discord.blood',
+		url: 'https://github.com/infinitytmbots/discord.blood',
+		language: 'Blood',
+		apiVer: 10,
+		gwVer: 10,
+		voiceVer: 'E2EE',
+		slashCommands: 'Yes',
+		messageComponents: 'Yes',
+		modals: 'Yes',
+		threads: 'Yes',
+		guildStickers: 'Yes',
+		contextMenus: 'Yes',
+		scheduledEvents: 'Yes',
+		timeouts: 'Yes',
+		automod: 'Yes',
+		forums: 'Yes',
+		monetization: 'Yes',
+		userApps: 'Yes',
+		polls: 'Yes',
+		forwarding: 'Yes',
+		appEmoji: 'Yes',
+		search: 'Yes'
+	},
+	{
 		name: 'Concord',
 		url: 'https://github.com/Cogmasters/concord',
 		language: 'C',
